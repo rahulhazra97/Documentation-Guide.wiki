@@ -62,8 +62,6 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 - [Apostrophe](#apostrophe)
 - [Hyphen (-) ](#hyphen)
 
-[Spectro Cloud Word List](#spectro-cloud-word-list)
-
 [UI Elements (naming)](#ui-elements-naming)
 
 - [Commands and Parameters](#commands-and-parameters)
@@ -322,23 +320,19 @@ Research proven layout choices to make your layout decision before developing yo
 
 We welcome all contributions towards docs and education. The following content layout formats will guide you when contributing to the Spectro Cloud documentation: 
 
-1. [Spectro Cloud Contribution Framework](https://docs.google.com/document/d/1L2St9scxbuGDRk7cWhWOdFr0RnINT2IMxnPDiSs36GM/edit?usp=sharing)
-
-Please review the [Spectro Cloud Contribution Framework](https://docs.google.com/document/d/1L2St9scxbuGDRk7cWhWOdFr0RnINT2IMxnPDiSs36GM/edit?usp=sharing) for documentation and education at Spectro Cloud. Familiarizing yourself with our contribution framework guide will help you gain valuable insights and instructions tailored to our platform. It will help you create meaningful and impactful contributions, ensuring the quality and coherence of our documentation and educational resources.
-
-2. [Blogs](https://docs.google.com/document/d/1CS3aKehmyNoYuFYPgPLSNIHlSMPq3zFbxZU9yU74WOo/edit?usp=sharing) 
+1. [Blogs](#blogs)
 
 
-So you've been asked to write some blogs for Spectro Cloud. Maybe you're excited, perhaps you're nervous, or maybe you're pissed off because you have better things to do. But we all share the same goal: publishing top-notch content to enhance our market presence and serve our customers better. Our [blogs](https://www.spectrocloud.com/blog/) follow a user-friendly card layout. This layout includes an image, a title, a brief description, and optional details such as a call-to-action (CTA), author bio, and social media sharing. Visit Spectrocloud blogs to explore this layout in detail. Learn how to frame a blog layout in the [How to write a blog at Spectro Cloud](https://docs.google.com/document/d/1CS3aKehmyNoYuFYPgPLSNIHlSMPq3zFbxZU9yU74WOo/edit?usp=sharing) page.
+So you've been asked to write some blogs for Spectro Cloud. Maybe you're excited, perhaps you're nervous, or maybe you're pissed off because you have better things to do. But we all share the same goal: publishing top-notch content to enhance our market presence and serve our customers better. Our [blogs](https://www.spectrocloud.com/blog/) follow a user-friendly card layout. This layout includes an image, a title, a brief description, and optional details such as a call-to-action (CTA), author bio, and social media sharing. Visit Spectrocloud blogs to explore this layout in detail. Learn how to frame a blog layout in the [How to write a blog at Spectro Cloud](#how-to-write-a-blog-at-Spectro-Cloud) page.
 
-3. Packs Layout
+2. [Packs Layout](#packs-layout)
 
-Before you begin creating your own Packs page, we highly recommend reviewing the [Packs Layout](https://docs.google.com/document/d/1mdmC8uNIl6qgcX0zixwUbrW2Srvxd8QsQXT-wfJK23o/edit?usp=sharing) page. Documenting Packs can be challenging due to their complex nature, involving multiple components and dependencies. However, this documentation is immensely valuable to users. It provides practical guidance, pre-configured solutions, and supported versions, saving time and streamlining deployments. Well-documented Packs enable users to simplify their workflows and maximize efficiency to deploy and manage infrastructure, applications, or services easily.
+Before you begin creating your own Packs page, we highly recommend reviewing the [Packs Layout](#packs-layout) page. Documenting Packs can be challenging due to their complex nature, involving multiple components and dependencies. However, this documentation is immensely valuable to users. It provides practical guidance, pre-configured solutions, and supported versions, saving time and streamlining deployments. Well-documented Packs enable users to simplify their workflows and maximize efficiency to deploy and manage infrastructure, applications, or services easily.
 
-The[Packs Layout](https://docs.google.com/document/d/1mdmC8uNIl6qgcX0zixwUbrW2Srvxd8QsQXT-wfJK23o/edit?usp=sharing) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
+The [Packs Layout](https://docs.google.com/document/d/1mdmC8uNIl6qgcX0zixwUbrW2Srvxd8QsQXT-wfJK23o/edit?usp=sharing) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
 
 
-4. [How to](https://docs.google.com/document/d/1SNsu11FB2vD7fsejlC7iB5dkw3cCILZ0QZGRUOlrgMY/edit?usp=sharing) Layout
+3. [How to](#how-to-layout) Layout
 
 How-to documentation helps the user perform a particular task correctly. A correctly executed how-to guide,
 
@@ -350,11 +344,11 @@ How-to documentation helps the user perform a particular task correctly. A corre
 
 - Reduces time spent searching for task assistance.
 
-The [How-to Layout](https://docs.google.com/document/d/1SNsu11FB2vD7fsejlC7iB5dkw3cCILZ0QZGRUOlrgMY/edit?usp=sharing) page guides you to build how-to documentation that impacts. A how-to guide suggests a simple actionable strategy to build standardized internal processes to operate seamlessly and meet your project goals. How-tos create impact by making them easily discovered, producing applicable results, and allowing accessible user communication.
+The [How-to Layout](#how-to-layout) page guides you to build how-to documentation that impacts. A how-to guide suggests a simple actionable strategy to build standardized internal processes to operate seamlessly and meet your project goals. How-tos create impact by making them easily discovered, producing applicable results, and allowing accessible user communication.
 
 As your organization grows and evolves, so do your how-tos. How-tos should be discoverable, i.e., create a centralized knowledge system that answers all questions. Set direct communication channels for users to provide comments and feedback to foster better user collaboration. 
 
-5. Troubleshooting Layout
+4. [Troubleshooting Layout](#troubleshooting-layout)
 
 Troubleshooting is followed to tackle common work-related interruptions during uncertain problems. Problems can persist and hinder productivity, so users should have a comprehensive solution guide to refer to. 
 
@@ -362,13 +356,13 @@ A troubleshooting guide is a well-organized collection of guidelines that offer 
 
 Create sustainable troubleshooting documentation to solve problems. It eliminates reliance on memory, instils confidence, and builds trust with users. Structured documentation helps resolve problems effortlessly, even without prior knowledge. 
 
-Analyze device performance to diagnose problems effectively. Keep the process simple by opting for easy steps and basic shortcuts. Practice troubleshooting to enhance skills and make the guide more engaging. Utilize automation for quick and effortless guide creation. Learn how to create one for seamless operations on the[ Troubleshooting Layout](https://docs.google.com/document/d/19aTAbx56CDZnM7LLYi120tmIg0jC5cw7khnQxEKnPRY/edit?usp=sharing) page.
+Analyze device performance to diagnose problems effectively. Keep the process simple by opting for easy steps and basic shortcuts. Practice troubleshooting to enhance skills and make the guide more engaging. Utilize automation for quick and effortless guide creation. Learn how to create one for seamless operations on the[ Troubleshooting Layout](#troubleshooting-layout) page.
 
-6. Tutorial Layout 
+5. [Tutorial Layout](#tutorial-layout) 
 
 A tutorial guide is a crucial tool for creating practical tutorials. It acts as a roadmap, preventing errors and optimizing the user's learning experience. It provides clear, concise instructions or demonstrations to help users learn new skills or complete specific tasks. 
 
-By following a standardized tutorial template, you can ensure consistency, efficiency, and a professional image in your tutorial documents. Creating a tutorial plan and obtaining stakeholder approval is essential for alignment. Adhering to the tutorial plan process empowers you to deliver accurate, user-friendly, and impactful tutorials consistently. Learn how to create one for seamless operations on the[ Tutorial Layout](https://docs.google.com/document/d/1eGfPuaGYnhGVBANT5B22XeTecKiCkDYHxaOBx4F5mDk/edit?usp=sharing) page.
+By following a standardized tutorial template, you can ensure consistency, efficiency, and a professional image in your tutorial documents. Creating a tutorial plan and obtaining stakeholder approval is essential for alignment. Adhering to the tutorial plan process empowers you to deliver accurate, user-friendly, and impactful tutorials consistently. Learn how to create one for seamless operations on the [Tutorial Layout]((#tutorial-layout)) page.
 
 
 ## Language 
@@ -632,43 +626,9 @@ Use a hyphen ( - ) in the following context:
 | To indicate a range of numbers                                       | From 2021-2023.                                          | From 2021 to 2023.                                            |
 | To translate text                                                   | As a result, the entire stack - not just the infrastructure - of Kubernetes is deployed. | As a result, the entire stack, and not just the infrastructure, Kubernetes is deployed. |
 
-## Spectro Cloud Word List
 
 
-- <<feature>feature> menu - When referring to a feature’s sub-menu, such as tenant settings, refer to the menu by the features name, ex: tenant settings menu.
-
-- bare metal - two words.
-
-- cluster group - two words.
-
-- data center - two words.
-
-- Day-2 - always a proper noun.
-
-- drop-down menu - hyphen.
-
-- load balancer - two words when used as a noun. 
-
-- log in - use as a verb. 
-
-- login - (noun, adj).
-
-- Main menu - the main navigation pane of the product.
-
-- Palette Virtual Cluster - may be referenced as “virtual cluster” after initially defined in its full name.
-
-- prerequisite(s) - no hyphen.
-
-- unprotected - no hyphen.
-
-- User menu - the user menu that contains individual user actions such as logout and more.
-
-- on-prem - two words using hyphen.
-
-- out-of-the-box - include _the_.
-
-
-## UI Elements (naming)
+## UI Elements
 
 
 When referring to specific product user interface components, use the following approved terms.
