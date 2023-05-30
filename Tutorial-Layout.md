@@ -1,4 +1,17 @@
+# Tutorial Layout
+
 To create an impactful tutorial guide, you must create a tutorial plan and obtain stakeholder approval for alignment. Adhere to the [Tutorial Plan](#tutorial-plan) section, and the [Tutorial Layout](#tutorial-layout) section to deliver accurate, user-friendly, and impactful tutorials consistently. 
+
+# Table of Contents
+
+ [Tutorial Plan](#tutorial-plan)
+
+ [Tutorial Layout](#tutorial-layout)
+
+ [Markdown Layout](#markdown_layout)
+
+ [Section Breakdown](#section-breakdown)
+
 
 ## Tutorial Plan
 
