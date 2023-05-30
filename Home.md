@@ -7,7 +7,6 @@ Explore various topics like organizing, structuring, and writing clear documenta
 Here are some quick links to help you get started: 
 
 * [Spectro Cloud Style Guide](#spectro-cloud-style-guide)
-* [Blog Layout](#blog-layout)
 * [How-to Layout](#how-to-layout)
 * [Packs Layout](#packs-layout)
 * [Troubleshooting Layout](#troubleshooting-layout)
