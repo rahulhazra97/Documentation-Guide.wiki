@@ -2,7 +2,7 @@
 So you’ve been asked to write some [blog](https://www.spectrocloud.com/blog/) for Spectro Cloud. Maybe you’re excited; maybe you’re nervous… maybe you’re pissed off because you have better things to do. But here we are, and we all want to achieve the same thing: publishing the best content for our customers to help grow our profile in the market.
 We at Spectro Cloud Marketing can’t write your blogs for you. You’re the one with the deep, unique knowledge! But we can help make your life easier. And that’s where this guide comes in. It gives you a simple step-by-step process you can follow starting today.
 
-If anything isn’t making sense, or you need more help at any stage, please contact @Ant Newman on Slack.
+If anything isn’t making sense, or you need more help at any stage, please contact `@Ant Newman` on Slack.
 
 ## Step 1: Focus your idea
 
@@ -10,20 +10,20 @@ Every blog should have a target audience in mind and, ideally, help solve a clea
 
 ## Step 2: Decide what kind of value you’re going to deliver
 So you’ve defined your reader’s problem. What are you going to do about it? A blog can help a reader in lots of ways:
-* Defining concepts and offering primers for newbies to help them understand
-* Gathering resources from across the web into one place so they’re easy to use
-* Sharing some real-world best practices
-* Making recommendations to follow
-* Giving tangible step-by-step how-to guides
+* Defining concepts and offering primers for newbies to help them understand.
+* Gathering resources from across the web into one place so they’re easy to use.
+* Sharing some real-world best practices.
+* Making recommendations to follow.
+* Giving tangible step-by-step how-to guides.
 * Sharing new ideas, tools, projects or resources that are ‘state of the art.’
-* Arguing why a prevailing opinion or model is wrong or insufficient
-* Flagging common pitfalls or failures
-* Making predictions for the future
-* Highlighting important trends that should shape decisions
-* Telling an entertaining or relatable story
-* Publishing new research or data on a topic
-* Giving an insider’s perspective on how something works that the reader can’t get elsewhere
-* Forming a relatable personal connection (e.g. through a ‘day in the life’ of the author)
+* Arguing why a prevailing opinion or model is wrong or insufficient.
+* Flagging common pitfalls or failures.
+* Making predictions for the future.
+* Highlighting important trends that should shape decisions.
+* Telling an entertaining or relatable story.
+* Publishing new research or data on a topic.
+* Giving an insider’s perspective on how something works that the reader can’t get elsewhere.
+* Forming a relatable personal connection (e.g. through a ‘day in the life’ of the author.)
 
 These things are potentially helpful, but you will need help to do everything in a single blog. What would be most valuable for your reader? What do you want them to take away? You should be able to express this in a single sentence.
 
