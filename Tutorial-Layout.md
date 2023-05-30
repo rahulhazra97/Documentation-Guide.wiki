@@ -11,7 +11,7 @@ All tutorials require a tutorial plan document with stakeholder signoff before a
 
  ![image](https://github.com/rahulhazra97/Documentation-Guide/assets/126905240/72e6eca4-992a-45ea-9c80-ab5f3708deaf)
 
-* Next, copy the template to a Google Drive location of your choosing. <br />
+* Next, copy the template to a Google Drive location of your choosing. <br /> <br />
 ![image](https://github.com/rahulhazra97/Documentation-Guide/assets/126905240/1d2ce48e-ca26-47e5-be2c-4e4774531783)
 
 When you are ready for a review, tag the education team or notify the team by dropping a message in the Slack `education` channel.
