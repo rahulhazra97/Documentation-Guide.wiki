@@ -1,4 +1,4 @@
-To create an impactful tutorial guide, you must create a tutorial plan and obtain stakeholder approval for alignment. Adhere to the **Tutorial Plan **section, and the **Tutorial Layout **section to deliver accurate, user-friendly, and impactful tutorials consistently. 
+To create an impactful tutorial guide, you must create a tutorial plan and obtain stakeholder approval for alignment. Adhere to the **Tutorial Plan** section, and the **Tutorial Layout** section to deliver accurate, user-friendly, and impactful tutorials consistently. 
 
 ## Tutorial Plan
 
