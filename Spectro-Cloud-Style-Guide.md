@@ -320,19 +320,14 @@ Research proven layout choices to make your layout decision before developing yo
 
 We welcome all contributions towards docs and education. The following content layout formats will guide you when contributing to the Spectro Cloud documentation: 
 
-1. [Blogs](#blogs)
-
-
-So you've been asked to write some blogs for Spectro Cloud. Maybe you're excited, perhaps you're nervous, or maybe you're pissed off because you have better things to do. But we all share the same goal: publishing top-notch content to enhance our market presence and serve our customers better. Our [blogs](https://www.spectrocloud.com/blog/) follow a user-friendly card layout. This layout includes an image, a title, a brief description, and optional details such as a call-to-action (CTA), author bio, and social media sharing. Visit Spectrocloud blogs to explore this layout in detail. Learn how to frame a blog layout in the [How to write a blog at Spectro Cloud](#how-to-write-a-blog-at-Spectro-Cloud) page.
-
-2. [Packs Layout](#packs-layout)
+1. [Packs Layout](#packs-layout)
 
 Before you begin creating your own Packs page, we highly recommend reviewing the [Packs Layout](#packs-layout) page. Documenting Packs can be challenging due to their complex nature, involving multiple components and dependencies. However, this documentation is immensely valuable to users. It provides practical guidance, pre-configured solutions, and supported versions, saving time and streamlining deployments. Well-documented Packs enable users to simplify their workflows and maximize efficiency to deploy and manage infrastructure, applications, or services easily.
 
 The [Packs Layout](https://docs.google.com/document/d/1mdmC8uNIl6qgcX0zixwUbrW2Srvxd8QsQXT-wfJK23o/edit?usp=sharing) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
 
 
-3. [How to](#how-to-layout) Layout
+2. [How to Layout](#how-to-layout) 
 
 How-to documentation helps the user perform a particular task correctly. A correctly executed how-to guide,
 
@@ -348,7 +343,7 @@ The [How-to Layout](#how-to-layout) page guides you to build how-to documentatio
 
 As your organization grows and evolves, so do your how-tos. How-tos should be discoverable, i.e., create a centralized knowledge system that answers all questions. Set direct communication channels for users to provide comments and feedback to foster better user collaboration. 
 
-4. [Troubleshooting Layout](#troubleshooting-layout)
+3. [Troubleshooting Layout](#troubleshooting-layout)
 
 Troubleshooting is followed to tackle common work-related interruptions during uncertain problems. Problems can persist and hinder productivity, so users should have a comprehensive solution guide to refer to. 
 
@@ -358,7 +353,7 @@ Create sustainable troubleshooting documentation to solve problems. It eliminate
 
 Analyze device performance to diagnose problems effectively. Keep the process simple by opting for easy steps and basic shortcuts. Practice troubleshooting to enhance skills and make the guide more engaging. Utilize automation for quick and effortless guide creation. Learn how to create one for seamless operations on the[ Troubleshooting Layout](#troubleshooting-layout) page.
 
-5. [Tutorial Layout](#tutorial-layout) 
+4. [Tutorial Layout](#tutorial-layout) 
 
 A tutorial guide is a crucial tool for creating practical tutorials. It acts as a roadmap, preventing errors and optimizing the user's learning experience. It provides clear, concise instructions or demonstrations to help users learn new skills or complete specific tasks. 
 
