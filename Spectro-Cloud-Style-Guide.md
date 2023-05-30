@@ -324,7 +324,7 @@ We welcome all contributions towards docs and education. The following content l
 
 Before you begin creating your own Packs page, we highly recommend reviewing the [Packs Layout](#packs-layout) page. Documenting Packs can be challenging due to their complex nature, involving multiple components and dependencies. However, this documentation is immensely valuable to users. It provides practical guidance, pre-configured solutions, and supported versions, saving time and streamlining deployments. Well-documented Packs enable users to simplify their workflows and maximize efficiency to deploy and manage infrastructure, applications, or services easily.
 
-The [Packs Layout](https://docs.google.com/document/d/1mdmC8uNIl6qgcX0zixwUbrW2Srvxd8QsQXT-wfJK23o/edit?usp=sharing) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
+The [Packs Layout](#packs-layout) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
 
 
 2. [How to Layout](#how-to-layout) 
