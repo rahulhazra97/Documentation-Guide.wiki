@@ -13,6 +13,8 @@ Here are some quick links to help you get started:
 * [Tutorial Layout](#tutorial-layout)
 * [Word List](#word-list)
 
+Click on the pages to the right to directly visit 
+
 Stay tuned for fresh insights and tips. Happy documenting! 
 
 _Check back often for the latest insights and tips since we regularly update this with new content._
