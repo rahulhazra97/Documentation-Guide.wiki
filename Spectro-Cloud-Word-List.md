@@ -1,4 +1,4 @@
-## Spectro Cloud Word List
+# Spectro Cloud Word List
 
 
 - <<feature>feature> menu - When referring to a feature’s sub-menu, such as tenant settings, refer to the menu by the features name, ex: tenant settings menu.
