@@ -7,7 +7,7 @@ We aim to empower you with knowledge and tools for creating user-friendly docume
 Explore various topics like organizing, structuring, and writing clear documentation. Discover different layouts, style guides, troubleshooting techniques, and tutorials.
 Here are some quick links to help you get started: 
 
-* [Spectro Cloud Style Guide](#spectro=cloud-style-guide)
+* [Spectro Cloud Style Guide](#spectro-cloud-style-guide)
 * [Blog Layout](#blog-layout)
 * [How-to Layout](#how-to-layout)
 * [Packs Layout](#packs-layout)
