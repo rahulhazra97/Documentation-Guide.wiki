@@ -5,7 +5,7 @@ Whether it's software, APIs, or processes, our wiki will help you produce high-q
 
 Explore various topics such as organizing, structuring, and writing clear documentation. Discover different layouts, style guides, troubleshooting techniques, and tutorials. Here are some quick links to help you get started:
 
-* [Spectro Cloud Style Guide](#https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide)
+* [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide)
 * [How-to Layout](#how-to-layout)
 * [Packs Layout](#packs-layout)
 * [Troubleshooting Layout](#troubleshooting-layout)
