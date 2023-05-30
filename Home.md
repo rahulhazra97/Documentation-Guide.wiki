@@ -1,13 +1,12 @@
-Welcome to the Spectro Cloud Documentation-Guide Wiki! 🚀 
+Welcome to the Spectro Cloud Style Guide! 🚀 
 
-Whether you're a technical writer, developer, or looking to enhance your documentation skills, we're here to assist you.
-Whether it's software, APIs, or processes, our wiki will help you produce high-quality content that meets your users' needs.
+The [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide) provides standards and guidelines for developing Spectro Cloud-related documentation. This guide explores various topics to help you translate the Spectro Cloud style and voice in your content. 
 
-Explore various topics such as organizing, structuring, and writing clear documentation. Discover different layouts, style guides, troubleshooting techniques, and tutorials. Here are some quick links to help you get started:
+Refer to the [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide)to understand how to build accessible inclusive  
 
-* [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide)
-* [How-to Layout](#how-to-layout)
-* [Packs Layout](#packs-layout)
+Also, check the following resources to structure your content layout: 
+* [How-to Layout](#how-to-layout): A how-to’s purpose is to help the user perform a particular task correctly. This guide helps you build impactful Spectro Cloud how-to guides that follow the described layout standard.
+* [Packs Layout](#packs-layout):  Packs page can be challenging and complex since they involve multiple dependencies and components. This guide helps you build user-friendly Spectro Cloud Packs docs that follow the described layout standard.
 * [Troubleshooting Layout](#troubleshooting-layout)
 * [Tutorial Layout](#tutorial-layout)
 * [Word List](#word-list)
