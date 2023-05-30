@@ -1,6 +1,6 @@
 # How-To-Guide
 
-All Spectro Cloud How-Tos are expected to have the same look and feel. The How-To text and voice must adhere to the Spectro Cloud[ style guide](https://spectrocloud.atlassian.net/wiki/spaces/DE/pages/1765933057/Spectro+Cloud+Internal+Style+Guide) for a universal look and feel. The how-tos layout must also feel familiar to the reader; therefore, all how-tos must follow the layout standard described on this page.
+All Spectro Cloud How-Tos are expected to have the same look and feel. The How-To text and voice must adhere to the Spectro Cloud [style guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide) for a universal look and feel. The how-tos layout must also feel familiar to the reader; therefore, all how-tos must follow the layout standard described on this page.
 
 > ℹ️ Tutorial vs How-to - What is the difference? <br />
 > * A how-to directs the reader on how to complete the work without diving into specifics. A tutorial dives into the specifics and explains concepts in great detail.
