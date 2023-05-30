@@ -39,13 +39,6 @@ N. Action N
 
 ## Section Breakdown
 
-| Section        | Description |
-|----------------|-------------|
-| Title          |             |
-| Prerequisites  |             |
-| Enablement     |             |
-| Validate       |             |
-
 <table>
 <tr>
 <td> Section </td> <td> Description </td>
