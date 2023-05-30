@@ -1,5 +1,5 @@
  
-Welcome to the Documentation-Guide Wiki! 🚀 
+Welcome to the Spectro Cloud Documentation-Guide Wiki! 🚀 
 
 Whether you're a technical writer, developer or want to enhance your documentation skills, we're here to assist you.
 We aim to empower you with knowledge and tools for creating user-friendly documentation. Whether it's software, APIs, or processes, our wiki will help you produce high-quality content that meets your users' needs.
