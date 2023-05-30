@@ -1,4 +1,6 @@
-# Tutorial Plan
+To create an impactful tutorial guide, you must create a tutorial plan and obtain stakeholder approval for alignment. Adhere to the **Tutorial Plan **section, and the **Tutorial Layout **section to deliver accurate, user-friendly, and impactful tutorials consistently. 
+
+## Tutorial Plan
 
 All tutorials require a tutorial plan document with stakeholder signoff before authoring. Writing the plan out prevents incorrect deliverables and reduces the chance of time spent inefficiently. The tutorial plan process will help you create a much higher-quality tutorial.
  
