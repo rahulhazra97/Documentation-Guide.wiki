@@ -10,6 +10,8 @@ A Packs doc is no different than a regular documentation page, except that it in
 
  [Section Breakdown](#section-breakdown)
 
+ [Examples](#examples)
+
 ## Markdown Layout
 
 The following is a high-level overview of the markdown structure that packs docs should contain. Note the markdown heading sizes. 
