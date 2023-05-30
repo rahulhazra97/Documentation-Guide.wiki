@@ -4,6 +4,12 @@ All Spectro Cloud Packs docs are expected to have the same look and feel. The te
 
 A Packs doc is no different than a regular documentation page, except that it includes supported versions and a References section that links to external sources instead of a Resources section.
 
+# Table of Contents
+
+ [Markdown Layout](#markdown-layout)
+
+ [Section Breakdown](#section-breakdown)
+
 ## Markdown Layout
 
 The following is a high-level overview of the markdown structure that packs docs should contain. Note the markdown heading sizes. 
