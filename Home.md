@@ -1,8 +1,9 @@
 Welcome to the Spectro Cloud Style Guide! 🚀 
 
-The [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide) provides standards and guidelines for developing Spectro Cloud-related documentation. This guide explores various topics to create focused, clean and impactful Spectro Cloud content the best way you can. Translate your content's style and voice to build accessible and inclusive documentation. 
+The [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide) provides standards and guidelines for developing Spectro Cloud-related documentation in line with our brand voice and style.  We believe in communicating effectively with all users and focus on keeping it simple, concise, and friendly.
 
-Refer to the [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide), and explore sections on content format, content layouts, language, punctuation and grammar, and more.   
+To ensure your documentation reflects our unique voice and style, we highly recommend starting by reviewing the [Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide). Create engaging, inclusive, and accessible content by incorporating the guide into your writing. Use the [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide) to effectively translate our preferred communication approach into impactful documentation, ensuring that your content resonates with our audience and encourages interaction.
+   
 
 Also, check the following resources to structure your content layout: 
 * [How-to Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/How-to-Layout) 
