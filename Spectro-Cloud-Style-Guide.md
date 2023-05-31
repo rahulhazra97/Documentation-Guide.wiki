@@ -585,18 +585,18 @@ Here is an example.
 
 The above table includes the following details for each parameter:
 
-Parameter Name: Descriptive name for the parameter.
+**Parameter Name**: Descriptive name for the parameter.
 
-Description: Brief explanation of the parameter's purpose.
+**Description**: Brief explanation of the parameter's purpose.
 
-Data Type: The type of data expected for the parameter.
+**Data Type**: The type of data expected for the parameter.
 
-Default Value: The default value assigned to the parameter, if applicable.
+**Default Value**: The default value assigned to the parameter, if applicable.
 
-Allowed Values: The valid options or ranges for the parameter.
+**Allowed Values**: The valid options or ranges for the parameter.
 
-Required/Optional: Indicates whether the parameter is required or optional.
+**Required/Optional**: Indicates whether the parameter is required or optional.
 
-Dependencies/Interactions: Any dependencies or interactions with other parameters.
+**Dependencies/Interactions**: Any dependencies or interactions with other parameters.
 
 Usage Example: Practical example showcasing how the parameter is used.
