@@ -573,7 +573,7 @@ Document parameters to provide users with comprehensive and accessible informati
 
 Using the correct path, specify the main object, sub-object, properties, and any standalone parameter.
 
-| Context                                | Example                    |
+| Context                                | Example                    | 
 |----------------------------------------|----------------------------|
 | Specify the main object                | `pack:content:`            |
 | Specify the sub-object within the main object   | `pack.content.images:`     |
