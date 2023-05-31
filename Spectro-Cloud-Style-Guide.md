@@ -368,22 +368,6 @@ This section guides you to your content using easy and simple-to-understand lang
 
 To use nouns, see [Capitalization](#capitalization). Use pronouns to clearly refer to the noun it’s replacing (its antecedent) to avoid ambiguity and confusion. Use gender-neutral pronouns to accommodate all users. See [Gender](#gender), to learn how more about gender-neutral pronouns. Use personal pronouns to offer a friendly tone. To learn more about using pronouns, see [Person](#person). Use relative pronouns: that, which, or who. 
 
-### Capitalization
-
-Capitalize the first word and all proper nouns, such as product names. To learn more about proper nouns, see [Nouns and Pronouns](#nouns-and-pronouns). 
-
-| Good  ✅                                                                          |  Bad ❌                                                                         |
-|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| A common container orchestration platform used in the industry is Kubernetes. | a common container orchestration platform used in the industry is kubernetes. |
-| Navigate to the Pallete console.                                              | Navigate to the pallete console.                                             |
-
-Don’t capitalize common nouns unless required.
-
-- Kubernetes is an open-source container orchestration platform.
-
-
-- Kubectl allows you to connect to, configure and work with your clusters through the command line.
-
 ### Prepositions
 
 Use the preposition to convey the notion of an enclosed space surrounded or closed off on all sides.
@@ -492,6 +476,22 @@ Use the following practice to link URLs for images in Markdown. Replace the URL 
 
 
 Use punctuation and grammar style conventions to localize your content into consistent information. Generally, use punctuation judiciously to preserve the content’s meaning, using it only when necessary.  Tailor your grammar style to reflect the mood and personality to build engaging content for the user. 
+
+### Capitalization
+
+Capitalize the first word and all proper nouns, such as product names. To learn more about proper nouns, see [Nouns and Pronouns](#nouns-and-pronouns). 
+
+| Good  ✅                                                                          |  Bad ❌                                                                         |
+|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| A common container orchestration platform used in the industry is Kubernetes. | a common container orchestration platform used in the industry is kubernetes. |
+| Navigate to the Pallete console.                                              | Navigate to the pallete console.                                             |
+
+Don’t capitalize common nouns unless required.
+
+- Kubernetes is an open-source container orchestration platform.
+
+
+- Kubectl allows you to connect to, configure and work with your clusters through the command line.
 
 ### Voice
 
