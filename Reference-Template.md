@@ -1,9 +1,12 @@
 This page outlines the [Tutorial Plan](#tutorial-plan) template. Use the following template as your reference to create your Tutorial Plan.
+
+For your next steps, refer to the [Tutorial Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Layout#tutorial-layout) page. 
 <br /> <br />
 
 <h1 align="center">Tutorial Plan</h1>
 
 Author: 
+
 Date:
 
 
