@@ -10,9 +10,11 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 
  [About this guide](#about-this-guide)
 
- - [SpectroCloud Style and Voice](#spectrocloud-style-and-voice)
+[SpectroCloud Style and Voice](#spectrocloud-style-and-voice)
  - [Simplified English](#simplified-english)
  - [SpectroCloud Voice](#spectrocloud-voice)
+ - [Active voice](#active-voice)
+ - [Passive voice](#passive-voice)
 
 [Accessibility and Inclusion](#accessibility-and-inclusion)
 
@@ -39,7 +41,6 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 [Language](#language)
 
 - [Nouns and Pronouns](#nouns-and-pronouns)
-- [Capitalization](#capitalization)
 - [Prepositions](#prepositions)
 - [Present tense](#present-tense)
 - [Person](#person)
@@ -48,13 +49,10 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 
 - [Cross-references](#cross-references)
 - [External URLs](#external-urls)
-- [Image URLs](#image-urls)
 
 [Punctuation and Grammar](#punctuation-and-grammar)
 
-- [Voice](#voice)
-- [Active voice](#active-voice)
-- [Passive voice](#passive-voice)
+- [Capitalization](#capitalization)
 - [Period, Exclamation Mark, and Question Mark](#period-exclamation-mark-and-question-mark)
 - [Colon and Semicolon](#colon-and-semicolon)
 - [Slash](#slash)
@@ -67,11 +65,6 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 - [Commands and Parameters](#commands-and-parameters)
 - [Command Output](#command-output)
 - [Parameters](#parameters)
-
-
-
-
-
 
 
 ## About this guide
@@ -97,7 +90,7 @@ More importantly, simple language helps the reader retain information and more r
 
 ### SpectroCloud Voice
 
-We want our Spectro Cloud content to be:
+Write in a simple voice. We explain our process and actions with simple messages and to the point. We want our Spectro Cloud content to be:
 
 - Simple: For all users to understand it. 
 
@@ -116,6 +109,31 @@ Here are some tips to implement in your content:
 - Include practical tips and actionable information to build trust.
 
 - Create content that is needed at the time. 
+
+
+### Active voice
+
+Use the active voice whenever possible. The active voice is usually more direct and vigorous than the passive. When you write a sentence in the active voice, it is also usually shorter than in the passive voice.
+Address the user when creating text content. Use the noun, you. Use, we, when providing the user with recommendations. We want to take ownership of our guidance, so avoid hiding using “it is recommended.”
+
+| Good  ✅                                                              | Bad ❌                                                             |
+|-------------------------------------------------------------------|-----------------------------------------------------------------|
+| Use the kubectl cli to create a namespace titled “mgmt”.                                | The Kubectl CLI can be used to create namespaces titled “mgmt”                         |
+| Prior to upgrading, ensure you have carefully reviewed the release notes for deprecation notices.                          | Release notes should be carefully verified for deprecation notices prior to an upgrade.                                         |
+|We recommended deploying Palette Enterprise in a highly-available configuration of at least three nodes.                           | It is recommended to deploy Palette Enterprise in a highly-available configuration of at least three nodes.                          |
+
+### Passive voice
+
+
+Passive voice is a good fit when the agent or user performs an obvious, unimportant, or unknown action. Passive voice can also be used when you wish to postpone mentioning the agent until the last part of the sentence or avoid mentioning the agent. The passive voice is effective in these situations because it highlights the action and what is acted upon rather than the agent acting.
+
+| Good  ✅                                                              | Bad ❌                                                             |
+|-------------------------------------------------------------------|-----------------------------------------------------------------|
+| The dispatcher is notifying police that three prisoners have escaped.                               | Police are being notified that three prisoners have escaped.                        |
+| Surgeons successfully performed a new experimental liver-transplant operation yesterday.                         | A new experimental liver-transplant operation was performed successfully yesterday.                                         |
+|In this tutorial, you learned how Palette allows operators to manage Kubernetes environments easily.                           | The tutorial explained how Pallete can be used easily to manage Kubernetes environments.                        |
+
+
 
 ## Accessibility and Inclusion
 
@@ -455,22 +473,11 @@ Link to the most relevant heading so users can have easier access. Test all the 
 
 Examples: 
 
-- For more information on **Add-on** types go to step four.
+- An active [MAAS API key](https://maas.io/docs/api-authentication-reference) which can be generated in the MAAS web console.
 
-- Enable **HTTP Event Collector (HEC)** in Splunk.
+- Enable [HTTP Event Collector (HEC)](https://www.outcoldsolutions.com/docs/monitoring-kubernetes/v5/installation/#enable-http-event-collector-in-splunk) in Splunk.
 
-- Refer to the **Prometheus Operational aspects** documentation for additional guidance. 
-
-### Image URLs 
-
-Start the URL with a forward slash ("/") and specify the path relative to the site's root directory. It can help to maintain a standardized format and stability of image references within your web content.  
-Use the following practice to link URLs for images in Markdown. Replace the URL in the parentheses after the image's alt text. 
-
-```
-
-![App Mode and Cluster Mode.](/shared/palette/mode.png)
-
-```
+- Refer to the [Prometheus Operational aspects](https://prometheus.io/docs/prometheus/latest/storage/#operational-aspects) documentation for additional guidance. 
 
 ## Punctuation and Grammar
 
@@ -493,31 +500,6 @@ Don’t capitalize common nouns unless required.
 
 - Kubectl allows you to connect to, configure and work with your clusters through the command line.
 
-### Voice
-
-Write in a simple voice. We explain our process and actions with simple messages and to the point.
-
-### Active voice
-
-Use the active voice whenever possible. The active voice is usually more direct and vigorous than the passive. When you write a sentence in the active voice, it is also usually shorter than in the passive voice.
-Address the user when creating text content. Use the noun, you. Use, we, when providing the user with recommendations. We want to take ownership of our guidance, so avoid hiding using “it is recommended.”
-
-| Good  ✅                                                              | Bad ❌                                                             |
-|-------------------------------------------------------------------|-----------------------------------------------------------------|
-| Use the kubectl cli to create a namespace titled “mgmt”.                                | The Kubectl CLI can be used to create namespaces titled “mgmt”                         |
-| Prior to upgrading, ensure you have carefully reviewed the release notes for deprecation notices.                          | Release notes should be carefully verified for deprecation notices prior to an upgrade.                                         |
-|We recommended deploying Palette Enterprise in a highly-available configuration of at least three nodes.                           | It is recommended to deploy Palette Enterprise in a highly-available configuration of at least three nodes.                          |
-
-### Passive voice
-
-
-Passive voice is a good fit when the agent or user performs an obvious, unimportant, or unknown action. Passive voice can also be used when you wish to postpone mentioning the agent until the last part of the sentence or avoid mentioning the agent. The passive voice is effective in these situations because it highlights the action and what is acted upon rather than the agent acting.
-
-| Good  ✅                                                              | Bad ❌                                                             |
-|-------------------------------------------------------------------|-----------------------------------------------------------------|
-| The dispatcher is notifying police that three prisoners have escaped.                               | Police are being notified that three prisoners have escaped.                        |
-| Surgeons successfully performed a new experimental liver-transplant operation yesterday.                         | A new experimental liver-transplant operation was performed successfully yesterday.                                         |
-|In this tutorial, you learned how Palette allows operators to manage Kubernetes environments easily.                           | The tutorial explained how Pallete can be used easily to manage Kubernetes environments.                        |
 
 ### Period, Exclamation Mark, and Question Mark
 
