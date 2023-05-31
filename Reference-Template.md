@@ -1,4 +1,3 @@
-# Reference Template
 This page outlines the [Tutorial Plan](#tutorial-plan) template. Use the following template as your reference to create your Tutorial Plan.
 <br /> <br />
 
