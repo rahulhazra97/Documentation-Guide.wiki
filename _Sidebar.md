@@ -6,4 +6,5 @@
 ### [Packs Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Packs-Layout)
 ### [Troubleshooting Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Troubleshooting-Layout)
 ### [Tutorial Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Layout)
+#### [Reference Template](https://github.com/rahulhazra97/Documentation-Guide/wiki/Reference-Template)
 ## [Spectro Cloud Word List](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Word-List)
