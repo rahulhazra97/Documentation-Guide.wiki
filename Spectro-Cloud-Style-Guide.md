@@ -573,9 +573,30 @@ Document parameters to provide users with comprehensive and accessible informati
 
 Using the correct path, specify the main object, sub-object, properties, and any standalone parameter.
 
-| Context                                | Example                    | 
-|----------------------------------------|----------------------------|
-| Specify the main object                | `pack:content:`            |
-| Specify the sub-object within the main object   | `pack.content.images:`     |
-| Specify a property within the main object   | `pack.content.images.image:`  |
-| Specify a standalone parameter         | `system.uri`               |
+Here is an example.
+
+| Parameter Name    | Description                                                 | Data Type | Default Value | Allowed Values  | Required/Optional | Dependencies/Interactions  | Usage Example                                |
+|-------------------|-------------------------------------------------------------|-----------|---------------|-----------------|-------------------|----------------------------|----------------------------------------------|
+| internal          | Specifies the MongoDB deployment type                        | Boolean   | n/a           | n/a             | Required          | n/a                        | `internal: true`                            |
+| databaseUrl       | URL for MongoDB                                             | String    | n/a           | n/a             | Required          | n/a                        | `databaseUrl: mongodb://localhost:27017`      |
+| databasePassword  | The password for MongoDB                                    | String    | ""            | n/a             | Optional          | Depends on `internal`      | `databasePassword: mysecretpassword`          |
+| replicas          | Number of MongoDB replicas to start                         | Integer   | 3             | 1 to 10         | Required          | n/a                        | `replicas: 5`                               |
+
+
+The above table includes the following details for each parameter:
+
+Parameter Name: Descriptive name for the parameter.
+
+Description: Brief explanation of the parameter's purpose.
+
+Data Type: The type of data expected for the parameter.
+
+Default Value: The default value assigned to the parameter, if applicable.
+
+Allowed Values: The valid options or ranges for the parameter.
+
+Required/Optional: Indicates whether the parameter is required or optional.
+
+Dependencies/Interactions: Any dependencies or interactions with other parameters.
+
+Usage Example: Practical example showcasing how the parameter is used.
