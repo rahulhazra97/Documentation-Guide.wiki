@@ -36,8 +36,6 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 - [InfoBox](#infobox)
 - [Future features](#future-features)
 
-[Content Layout](#content-layout)
-
 [Language](#language)
 
 - [Nouns and Pronouns](#nouns-and-pronouns)
@@ -49,16 +47,13 @@ This document is by the Spectro Cloud Documentation Team of writers chartered to
 
 - [Cross-references](#cross-references)
 - [External URLs](#external-urls)
+- [Slash](#slash)
 
 [Punctuation and Grammar](#punctuation-and-grammar)
 
 - [Capitalization](#capitalization)
 - [Period, Exclamation Mark, and Question Mark](#period-exclamation-mark-and-question-mark)
 - [Colon and Semicolon](#colon-and-semicolon)
-- [Slash](#slash)
-- [Parentheses and Brackets](#parentheses-and-brackets)
-- [Apostrophe](#apostrophe)
-- [Hyphen (-) ](#hyphen)
 
 [UI Elements (naming)](#ui-elements-naming)
 
@@ -328,55 +323,6 @@ Avoid documenting features, products, or behaviours that are currently unavailab
 |-------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | MagicProduct supports JSON input files.    | MagicProduct supports JSON input files. In future releases, YAML file support will be added. |
 
-## Content Layout
-
-To create great content, begin with a plan to present the data cohesively. The more we reflexively add information to the documentation, the more the documentation helps users to accomplish their tasks. Ask the Technical Writing team if you have questions when planning, authoring, documentation, or editing. We’re available on Slack in #docs.  
-
-Build content strategy early. Collaborate with the relevant stakeholders like the PM, design, and marketing partners to develop an outline and preliminary drafts. Identify the content layouts your design needs and solve roadblocks during content strategy planning. 
-
-Research proven layout choices to make your layout decision before developing your content. Try to check which content item fits your design the best. Create opportunities for reader interaction within your content. Adapt content layout elements based on the type of content. 
-
-We welcome all contributions towards docs and education. The following content layout formats will guide you when contributing to the Spectro Cloud documentation: 
-
-1. [Packs Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Packs-Layout)
-
-Before you begin creating your own Packs page, we highly recommend reviewing the [Packs Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Packs-Layout) page. Documenting Packs can be challenging due to their complex nature, involving multiple components and dependencies. However, this documentation is immensely valuable to users. It provides practical guidance, pre-configured solutions, and supported versions, saving time and streamlining deployments. Well-documented Packs enable users to simplify their workflows and maximize efficiency to deploy and manage infrastructure, applications, or services easily.
-
-The [Packs Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Packs-Layout) page guides you in maintaining a consistent and user-friendly experience. Align your packs page seamlessly with the rest of the Spectro Cloud documentation to provide users with a familiar and intuitive experience.
-
-
-2. [How to Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/How-to-Layout) 
-
-How-to documentation helps the user perform a particular task correctly. A correctly executed how-to guide,
-
-- Addresses knowledge-sharing issues, 
-
-- Eliminates delays caused by knowledge gaps, 
-
-- Prevents chances of human errors, like failure to follow proper instructions, and
-
-- Reduces time spent searching for task assistance.
-
-The [How-to Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/How-to-Layout) page guides you to build how-to documentation that impacts. A how-to guide suggests a simple actionable strategy to build standardized internal processes to operate seamlessly and meet your project goals. How-tos create impact by making them easily discovered, producing applicable results, and allowing accessible user communication.
-
-As your organization grows and evolves, so do your how-tos. How-tos should be discoverable, i.e., create a centralized knowledge system that answers all questions. Set direct communication channels for users to provide comments and feedback to foster better user collaboration. 
-
-3. [Troubleshooting Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Troubleshooting-Layout)
-
-Troubleshooting is followed to tackle common work-related interruptions during uncertain problems. Problems can persist and hinder productivity, so users should have a comprehensive solution guide to refer to. 
-
-A troubleshooting guide is a well-organized collection of guidelines that offer strategies to identify, diagnose, and resolve a wide range of commonly occurring and unpredictable problems. It is a valuable reference tool to help individuals troubleshoot technical, operational, or functional difficulties effectively. Generally, the guide includes helpful tips, flowcharts or decision trees, and specific actions or solutions for each potential problem. Its purpose is to empower users to independently resolve issues, minimize downtime, and ensure seamless operations.
-
-Create sustainable troubleshooting documentation to solve problems. It eliminates reliance on memory, instils confidence, and builds trust with users. Structured documentation helps resolve problems effortlessly, even without prior knowledge. 
-
-Analyze device performance to diagnose problems effectively. Keep the process simple by opting for easy steps and basic shortcuts. Practice troubleshooting to enhance skills and make the guide more engaging. Utilize automation for quick and effortless guide creation. Learn how to create one for seamless operations on the[ Troubleshooting Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Troubleshooting-Layout) page.
-
-4. [Tutorial Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Layout) 
-
-A tutorial guide is a crucial tool for creating practical tutorials. It acts as a roadmap, preventing errors and optimizing the user's learning experience. It provides clear, concise instructions or demonstrations to help users learn new skills or complete specific tasks. 
-
-By following a standardized tutorial template, you can ensure consistency, efficiency, and a professional image in your tutorial documents. Creating a tutorial plan and obtaining stakeholder approval is essential for alignment. Adhering to the tutorial plan process empowers you to deliver accurate, user-friendly, and impactful tutorials consistently. Learn how to create one for seamless operations on the [Tutorial Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Layout) page.
-
 
 ## Language 
 
@@ -479,6 +425,16 @@ Examples:
 
 - Refer to the [Prometheus Operational aspects](https://prometheus.io/docs/prometheus/latest/storage/#operational-aspects) documentation for additional guidance. 
 
+### Slash
+
+We try to avoid using slashes. If required, use forward slashes ( / ) to  to imply a combination or to indicate a file path. 
+
+Use backslashes ( \ ) to list URLs. Omit `http://` unless the URL does not begin with `www` and any trailing slashes at the end of the URL unless the URL requires it. Use  `http://` in reference links as required.
+
+Example:
+https://console.spectrocloud.com 
+
+
 ## Punctuation and Grammar
 
 
@@ -530,79 +486,6 @@ Remember, the sentence before a colon should always be a complete thought.
 | Use a Deployment instead, and define your application in the spec section. | use a Deployment instead, and define your application in the spec section.   |    
 | Issue the following command:                                        | Issue the following command:                                                 |
 | kubectl get pods                                                   | kubectl get pods                                                            |
-
-### Slash
-
-
-Use forward slashes ( / ) in the following context:
-
-| Context                           | Good  ✅                                                                                                                            | Bad ❌                                                                                                                                 |
-|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| Used to imply a combination       | Public Clouds: AWS, Azure, and Google Cloud (both IaaS and managed Kubernetes services EKS/AKS/GKE).                          | .Public Clouds: AWS, Azure, and Google Cloud (both IaaS/managed Kubernetes services like EKS, either AKS, or, GKE)                 |
-|                                   | The client/server.                                                                                                             | The client or the server.                                                                                                           |
-| To indicate file path             | N/A                                                                                                                            | Not applicable.                                                                                                                     |
-|                                   | Workspace location for staging runtime configurations and logs (default $HOME/.palette).                                       | Workspace location for staging runtime configurations and logs (default $HOME.palette).                                               |
-
-Use backslashes ( \ ) to list servers and folders. To list URLs. Omit `http://` unless the URL does not benign with `www` and any trailing slashes at the end of the URL unless the URL requires it. Use  `http://` in reference links as required.
-
-Example:
-https://console.spectrocloud.com 
-
-### Parentheses and Brackets
-
-Opt for brackets to structure complex phrases instead of relying on dashes or commas. Maintain consistency in the font style, and use parentheses and brackets that match your main text. Whenever you're inclined to use parentheses, consider whether their need and potential impact on the reader's interest as they may detract from user engagement. 
-Use round brackets ( ) around non-defining phrases to add extra information, explain, clarify, or translate.
-
-
-| Good  ✅                                                              | Bad ❌                                                             |
-|-------------------------------------------------------------------|-----------------------------------------------------------------|
-| The reverse proxy Spectro Cloud manages is the forward reverse proxy (FRP).                              | The reverse proxy managed by Spectro Cloud is also known as FRP-  forward reverse proxy.                        |
-| Use an API client (e.gTerraform provider) to configure.                         |Use an API client, like Terraform provider, to configure.                                         |
-|Palette supports the FIPS-compliant Kubernetes (PXK and PXK-E) for enhanced security.                          | Palette supports the FIPS-compliant versions of Kubernetes for enhanced security.
-
-Use square brackets [ ] to enclose subsequent references, comments, updates, and translations or to denote placeholders or variable values.
-
-
-Examples: 
-- K8s version has been upgraded from 1.21 to 1.22.12 [the latest version in 1.22.]
-
-- Quoted by Luksa [2017, Simon and Schuster.]
-
-Use angle bracket ( > ) to indicate technical prompts, tabs, instructions, placeholders, keywords, and separate sequential steps. 
-
-Examples: 
-
-- Select App registrations > API permissions. 
-- C:>
-- Refer to the <placeholder> icon to navigate next.
-- ```<input type=text>```
-
-
-### Apostrophe
-
-
-Apostrophe (‘s) indicates possession. If a name already ends in s or z, and pronouncing it is difficult if you add an apostrophe, then consider rearranging the sentence to avoid the difficulty. Use it in the following context:
-
-| Context                                              | Good  ✅                                         | Bad ❌                                         |
-|------------------------------------------------------|---------------------------------------------|---------------------------------------------|
-| To form a possessive case for singular and plural nouns | Admins should update the assigned users’ passwords. | Admins should update the assigned user’s passwords. |
-| To denote period with noun phrases, but not adjectival phrases | The Kubernetes deployment was successful. | The Kubernetes’s deployment was successful. |
-| To indicate contractions with omitted letters | It takes a week to update. | It takes a week’s time to update. |
-| Do not use an apostrophe to clarify something if it pronounces odd. Instead, consider italicizing it. | It doesn’t support the OS pack. | It don’t support the OS pack. |
-|                                                     | Subtract all the x from y. | Subtract all the x’s from the y’s. |
-
-### Hyphen (-)
-
-Use a hyphen ( - ) in the following context:
-
-| Context                                                            | Good  ✅                                                     | Bad ❌                                                           |
-|--------------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------|
-| Before a noun in an adjectival phrase                                | It supports on-prem storage.                             | It supports storage that is on premise.                       |
-| Use a hyphen in an adjectival phrase before the noun with an adverb ending with -ly | The pack list is publicly available on GitHub.        | The pack list is publicly-available on GitHub.                 |
-| Use a hyphen with prefixes only if required to avoid confusion/mispronunciations | jq - A command-line JSON processor.                      | jq is the command-line JSON processor.                         |
-| To indicate a range of numbers                                       | From 2021-2023.                                          | From 2021 to 2023.                                            |
-| To translate text                                                   | As a result, the entire stack - not just the infrastructure - of Kubernetes is deployed. | As a result, the entire stack, and not just the infrastructure, Kubernetes is deployed. |
-
 
 
 ## UI Elements
