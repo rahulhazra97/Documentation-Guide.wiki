@@ -13,6 +13,6 @@
 
 ### [Tutorial Layout](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Layout)
 
-- [Tutorial Plan Template](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Plan Template)
+- [Tutorial Plan Template](https://github.com/rahulhazra97/Documentation-Guide/wiki/Tutorial-Plan-Template)
 
 ## [Spectro Cloud Word List](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Word-List)
