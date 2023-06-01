@@ -20,11 +20,11 @@ Before you contribute, take some time and become familiar with the content type 
 
 How-to guides help users perform a particular task or set of actions. A well-written how-to guide provides the following benefits:
 
-- Addresses knowledge-sharing issues 
+- Addresses knowledge-sharing issues. 
 
-- Eliminates delays caused by knowledge gaps 
+- Eliminates delays caused by knowledge gaps. 
 
-- Prevents user errors due to clear guidance
+- Prevents user errors due to clear guidance.
 
 - Reduces time spent searching for task assistance.
 
