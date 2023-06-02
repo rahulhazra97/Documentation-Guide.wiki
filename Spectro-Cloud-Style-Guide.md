@@ -1,6 +1,3 @@
-
-# Spectro Cloud Style Guide 
-
 The Spectro Cloud style guide provides standards and guidelines for developing Spectro Cloud-related documentation. The style guide will act as a tool to ensure that the content produced reflects our sense of style and voice.
 
 
