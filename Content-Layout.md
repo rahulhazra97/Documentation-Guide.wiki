@@ -1,5 +1,3 @@
-# Content Layout
-
 After you have reviewed the [Spectro Cloud Style Guide](https://github.com/rahulhazra97/Documentation-Guide/wiki/Spectro-Cloud-Style-Guide), the next step is planning and designing your content. 
 
 
